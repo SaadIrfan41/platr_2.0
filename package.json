@@ -1,0 +1,13 @@
+{
+  "name": "shinwari-pizza-hub",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "dev:socket": "pnpm --filter socket-server dev",
+    "dev": "pnpm run dev:web & pnpm run dev:socket",
+    "build": "pnpm -r run build"
+  }
+}

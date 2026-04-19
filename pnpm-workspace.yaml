@@ -1,0 +1,4 @@
+packages:
+  - "web"
+  - "socket-server"
+  - "packages/*"
